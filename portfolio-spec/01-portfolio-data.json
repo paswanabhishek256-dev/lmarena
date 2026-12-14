@@ -1,0 +1,206 @@
+{
+  "spec": {
+    "version": "1.0.0",
+    "title": "Abhishek Kumar Paswan — Interactive 3D Story-Mode Portfolio",
+    "generatedFor": "Any AI coding agent",
+    "sourceOfTruth": true,
+    "notes": "All site copy, links, and structured data live here. Build agents must read content from this file rather than hard-coding it. Items with value 'TODO' or keys ending in 'CONFIRM' must be confirmed by the owner before launch but do not block the build (use clearly-marked placeholders)."
+  },
+  "owner": {
+    "name": "Abhishek Kumar Paswan",
+    "preferredName": "Abhishek",
+    "role": "Full-Stack & AI Engineer",
+    "educationHeadline": "MCA, National Institute of Technology (NIT) Kurukshetra",
+    "headline": "Full-Stack Engineer building AI-powered products with clean architecture and delightful interfaces.",
+    "tagline": "I design and ship intelligent systems end-to-end — from Postgres schemas and FastAPI backends to reactive 3D frontends.",
+    "location": "Kurukshetra, India (NIT Kurukshetra)",
+    "availability": "Open to software / product engineering roles and collaborations.",
+    "phone": "+91-7044083407",
+    "email": "abhilaptop12345@gmail.com",
+    "summary": "MCA student at NIT Kurukshetra (CGPA: 8.89/10) with strong Data Structures & Algorithms skills and solid fundamentals in DBMS, Operating Systems, Computer Networks and OOPS. Solved 500+ LeetCode problems with a Contest Rating of 1600+. Hands-on full-stack experience in Python, Java and JavaScript building REST APIs, relational and NoSQL data models, and deployed web applications. Seeking a role in scalable software design and end-to-end product engineering.",
+    "links": {
+      "github": "https://github.com/Abhishekkumarpaswan",
+      "githubCONFIRM": "Username inferred from project repos; confirm full profile URL.",
+      "leetcode": "TODO: https://leetcode.com/u/<username>/",
+      "linkedin": "TODO: https://www.linkedin.com/in/<username>/",
+      "resumePdf": "TODO: host the provided resume PDF (Accenture (1).pdf) or a cleaned public version."
+    }
+  },
+  "education": [
+    {
+      "id": "mca",
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "National Institute of Technology, Kurukshetra",
+      "period": "2024 – 2027",
+      "score": "CGPA: 8.97/10",
+      "scoreNoteCONFIRM": "Education section lists 8.97; summary paragraph lists 8.89 — confirm the correct value.",
+      "highlights": ["Core CS: DSA, OOP, DBMS, OS, CN", "Built multiple deployed full-stack + AI projects", "Event Head, Mexperts Technical Society"]
+    },
+    {
+      "id": "bsc",
+      "degree": "B.Sc. Computer Science",
+      "institution": "University of Calcutta",
+      "period": "2021 – 2024",
+      "score": "CGPA: 6.60/10",
+      "highlights": ["Foundational CS coursework", "Began competitive programming & web development"]
+    }
+  ],
+  "skills": {
+    "grouped": [
+      {
+        "group": "Languages",
+        "items": ["Python", "Java", "JavaScript", "TypeScript", "SQL"]
+      },
+      {
+        "group": "Core CS",
+        "items": ["Data Structures & Algorithms", "OOP", "DBMS & SQL", "Operating Systems", "Computer Networks"]
+      },
+      {
+        "group": "Databases",
+        "items": ["PostgreSQL", "pgvector", "MongoDB (Mongoose ODM)", "MySQL"]
+      },
+      {
+        "group": "Frameworks & Backend",
+        "items": ["FastAPI", "Node.js", "Express.js", "React", "Zustand", "REST API Design"]
+      },
+      {
+        "group": "AI / ML",
+        "items": ["LLMs", "RAG Pipelines", "Prompt Engineering", "NLP"]
+      },
+      {
+        "group": "Tools",
+        "items": ["Git", "GitHub", "JWT", "bcrypt"]
+      }
+    ],
+    "primaryStack": ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL / pgvector", "MongoDB", "Node.js / Express"],
+    "aiMlFocus": ["LLMs", "RAG", "Prompt Engineering", "NLP", "Vector Search (pgvector)"]
+  },
+  "projects": [
+    {
+      "id": "resumex",
+      "name": "ResumeX",
+      "tagline": "AI Resume Builder & ATS Analyzer",
+      "category": "AI / Full-Stack",
+      "summary": "An AI-powered resume builder and optimization platform that tailors resumes to job descriptions and scores them with ATS-style analysis.",
+      "tech": ["Python", "FastAPI", "PostgreSQL", "pgvector", "Sentence-Transformers", "PyMuPDF", "JWT", "Next.js", "React", "TypeScript", "Tailwind CSS"],
+      "highlights": [
+        "Architected a FastAPI backend with JWT authentication (cookie/bearer tokens), CORS middleware, and PostgreSQL storage utilizing pgvector (Vector(384)) to model relational user profiles, Knowledge Base assets, and JSON resume layouts.",
+        "Engineered a hybrid retrieval algorithm for JD–resume matching, combining 384-dimensional dense vector cosine similarity, BM25 Okapi lexical scoring, and technology keyword boosts to compute section relevance and skill-gap metrics.",
+        "Built an ATS analyzer leveraging PyMuPDF and python-docx text extraction, custom section sanitization regexes, Flesch Reading Ease readability scoring, bullet metric/verb audits, and automated contextual placement tips for missing skills."
+      ],
+      "links": {
+        "github": "https://github.com/Abhishekkumarpaswan/ResumeX",
+        "live": "https://resume-buddy-pcpt.vercel.app",
+        "backendApi": "https://resumex-backend-skm3.onrender.com"
+      },
+      "storyBlurb": "Where my love of RAG and retrieval meets a real pain point — helping candidates beat the ATS with hybrid search.",
+      "accentColor": "#6ea8fe"
+    },
+    {
+      "id": "canw",
+      "name": "CANW",
+      "tagline": "Collaborative AI Notes Workspace",
+      "category": "AI / Full-Stack",
+      "summary": "A full-stack workspace to create, manage, and share AI-enhanced notes with AI-powered summaries, action-item extraction, and title suggestions.",
+      "tech": ["React", "Zustand", "Node.js", "Express", "MongoDB", "FastAPI", "JWT", "Grok API"],
+      "highlights": [
+        "Designed a three-collection MongoDB schema (Users, Notes, AI Usage Logs) with relational references, and built Express REST APIs for full note CRUD, tagging, archiving and full-text search.",
+        "Implemented JWT authentication with bcrypt password hashing, protected routes, and a token-based public note-sharing system with revocation.",
+        "Built a productivity dashboard using MongoDB aggregation queries for tag usage, weekly activity and AI-usage stats; integrated a FastAPI microservice for AI-generated summaries and action items."
+      ],
+      "links": {
+        "github": "https://github.com/Abhishekkumarpaswan/CANW",
+        "live": "TODO"
+      },
+      "storyBlurb": "Notes that think with you — a three-tier system where AI quietly turns raw notes into summaries and action items.",
+      "accentColor": "#7ee787"
+    },
+    {
+      "id": "bravyn",
+      "name": "Bravyn",
+      "tagline": "Full-Stack E-Commerce Platform",
+      "category": "Full-Stack / Web",
+      "summary": "A modern full-stack e-commerce application with authentication, product catalog, cart/wishlist, and a complete checkout workflow.",
+      "tech": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Cloudinary", "Google Auth"],
+      "highlights": [
+        "Built and deployed a full-stack e-commerce app with JWT authentication, protected routes, cart, wishlist and a complete checkout workflow.",
+        "Designed MongoDB schemas with Mongoose ODM and modular Express REST APIs with server-side validation and automated order-state tracking.",
+        "Implemented server-side search, category filtering and pagination to keep response payloads small as the catalogue grows."
+      ],
+      "links": {
+        "github": "https://github.com/Abhishekkumarpaswan/Bravyn",
+        "live": "TODO"
+      },
+      "storyBlurb": "A production-grade storefront — the project where I learned to keep payloads small and flows airtight.",
+      "accentColor": "#ffd479"
+    }
+  ],
+  "agentSkills": [
+    {
+      "id": "emil-skills",
+      "name": "Skills for Designers & Engineers",
+      "author": "emilkowalski",
+      "repo": "https://github.com/emilkowalski/skills",
+      "what": "A library of agent skills for building better UI — animation, design taste, gestures, performance, layout, and more.",
+      "whyFeatured": "Represents the design-engineering taste I aspire to and the tooling I use to ship polished interfaces."
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "author": "pbakaus",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "what": "A design-vocabulary / slop-detector for coding agents — steer with commands like bolder/quieter/animate, review with critique/audit.",
+      "whyFeatured": "The quality bar I hold my own AI-generated work to before shipping."
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "author": "Leonxlnx",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "what": "An agent skill that makes coding agents build professional, figma/x.ai-level company sites with art direction and a browser finish-gate.",
+      "whyFeatured": "A reference for the art-direction discipline behind this very portfolio's 3D scenes."
+    },
+    {
+      "id": "playwright-skill",
+      "name": "Playwright Skill",
+      "author": "lackeyjb",
+      "repo": "https://github.com/lackeyjb/playwright-skill",
+      "what": "General-purpose Playwright automation for coding agents — write & run real browser tests/flows on the fly.",
+      "whyFeatured": "How I validate interactive sites (visual, responsive, interaction testing) before delivery."
+    }
+  ],
+  "positions": [
+    {
+      "id": "mexperts",
+      "title": "Event Head",
+      "organization": "Mexperts Technical Society",
+      "institution": "National Institute of Technology, Kurukshetra",
+      "period": "July 2025 – Dec 2025",
+      "summary": "Led technical events and initiatives for the institute's technical society."
+    }
+  ],
+  "achievements": [
+    "Solved 500+ LeetCode problems across arrays, strings, trees, graphs, dynamic programming, greedy and binary search.",
+    "LeetCode Contest Rating 1600+.",
+    "Participated in 18+ rated contests practising time and space complexity optimization under strict time limits."
+  ],
+  "contact": {
+    "cta": "Let's build something intelligent.",
+    "email": "abhilaptop12345@gmail.com",
+    "phone": "+91-7044083407",
+    "socials": [
+      { "label": "GitHub", "url": "https://github.com/Abhishekkumarpaswan" },
+      { "label": "LeetCode", "url": "TODO: https://leetcode.com/u/<username>/" },
+      { "label": "LinkedIn", "url": "TODO: https://www.linkedin.com/in/<username>/" }
+    ]
+  },
+  "siteConfig": {
+    "conceptName": "DATA CONSTELLATION",
+    "conceptNote": "Working codename for the 3D world. Rename freely; the structure is what matters.",
+    "mode": "Single-page, scroll-driven story with deep-linkable chapters and an optional free-explore mode.",
+    "primaryLanguage": "en",
+    "theme": "dark, luminous, premium product-launch aesthetic",
+    "deploymentTarget": "Vercel (Next.js)",
+    "mustSupport": ["WebGL", "No-WebGL graceful fallback", "prefers-reduced-motion", "keyboard navigation", "mobile/touch"]
+  }
+}
